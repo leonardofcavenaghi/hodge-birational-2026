@@ -1520,3 +1520,100 @@ a.header-pill:focus-visible {
     background: rgba(15, 30, 48, 0.68);
     border-color: rgba(255, 255, 255, 0.4);
 }
+
+/* ==========================================================================
+   Venue: walking directions to Block 29
+   ========================================================================== */
+#venue { scroll-margin-top: 80px; }
+
+.venue-coords {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    background: var(--surface-tint);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    font-size: 0.95rem;
+    color: var(--text-color);
+}
+
+.venue-coords svg {
+    width: 18px;
+    height: 18px;
+    stroke: var(--secondary-color);
+    flex-shrink: 0;
+}
+
+.venue-coords .info-label {
+    margin-right: 6px;
+}
+
+.venue-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.venue-photo {
+    margin: 0;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.venue-photo a {
+    display: block;
+}
+
+.venue-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: opacity 0.2s ease;
+}
+
+.venue-photo a:hover img {
+    opacity: 0.9;
+}
+
+.venue-photo figcaption {
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    color: var(--inst-color);
+}
+
+.venue-photo figcaption strong {
+    color: var(--secondary-color);
+    margin-right: 4px;
+}
+
+.venue-credit {
+    margin-top: 14px;
+    font-size: 0.82rem;
+    color: var(--muted-color);
+}
+
+@media (max-width: 640px) {
+    .venue-grid {
+        grid-template-columns: 1fr;
+    }
+    .venue-coords {
+        align-items: flex-start;
+        font-size: 0.88rem;
+    }
+}
+
+.venue-credit a {
+    color: var(--muted-color);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.venue-credit a:hover {
+    color: var(--secondary-color);
+}
