@@ -1509,3 +1509,14 @@ footer.site-footer a:hover {
         color: #000000 !important;
     }
 }
+
+/* Venue pill links to the exact Google Maps coordinates */
+a.header-pill {
+    text-decoration: none;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+a.header-pill:hover,
+a.header-pill:focus-visible {
+    background: rgba(15, 30, 48, 0.68);
+    border-color: rgba(255, 255, 255, 0.4);
+}
