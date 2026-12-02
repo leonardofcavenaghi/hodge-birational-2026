@@ -796,6 +796,19 @@ main.container,
     border-radius: var(--radius-sm);
 }
 
+.subtitle-meta a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(24, 50, 71, 0.28);
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.subtitle-meta a:hover {
+    color: var(--secondary-color);
+    border-bottom-color: var(--secondary-color);
+}
+
 .table-wrap {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
@@ -1524,8 +1537,6 @@ a.header-pill:focus-visible {
 /* ==========================================================================
    Venue: walking directions to Block 29
    ========================================================================== */
-#venue { scroll-margin-top: 80px; }
-
 .venue-coords {
     display: flex;
     align-items: center;
