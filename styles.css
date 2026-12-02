@@ -334,6 +334,10 @@ main.container,
     color: var(--teal-color);
 }
 
+.section-tag.sage {
+    color: #1f5c38;
+}
+
 .card h3 {
     font-family: var(--font-serif);
     color: var(--primary-color);
@@ -362,6 +366,14 @@ main.container,
 
 .card h3.teal::after {
     border-bottom-color: var(--teal-color);
+}
+
+.card h3.sage {
+    color: #1f5c38;
+}
+
+.card h3.sage::after {
+    border-bottom-color: #1f5c38;
 }
 
 .card p {
@@ -780,6 +792,18 @@ main.container,
 .jump-pill.teal:hover {
     background-color: var(--teal-color);
     border-color: var(--teal-color);
+    color: #ffffff;
+}
+
+.jump-pill.sage {
+    background-color: var(--event-bg);
+    color: #1f5c38;
+    border-color: var(--event-border);
+}
+
+.jump-pill.sage:hover {
+    background-color: #1f5c38;
+    border-color: #1f5c38;
     color: #ffffff;
 }
 
@@ -1627,4 +1651,134 @@ a.header-pill:focus-visible {
 
 .venue-credit a:hover {
     color: var(--secondary-color);
+}
+
+/* ==========================================================================
+   Poster Presentations Grid
+   ========================================================================== */
+
+a.cell-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+a.cell-link:hover .spk-name {
+    color: #1f5c38;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.posters-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.poster-card {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-soft);
+    border-left: 3.5px solid #2b6b45;
+    border-radius: var(--radius-sm);
+    padding: 15px 17px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.poster-card:hover {
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+    border-left-color: var(--secondary-color);
+    transform: translateY(-1px);
+}
+
+.poster-card-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.poster-author {
+    font-weight: 700;
+    font-size: 0.98rem;
+    color: var(--primary-color);
+    line-height: 1.35;
+}
+
+.poster-num {
+    font-size: 0.72rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.04em;
+    color: #1f5c38;
+    background-color: var(--event-bg);
+    border: 1px solid var(--event-border);
+    padding: 2px 7px;
+    border-radius: 999px;
+    flex-shrink: 0;
+}
+
+.poster-inst {
+    font-size: 0.85rem;
+    color: var(--inst-color);
+    display: block;
+    margin-top: 2px;
+    line-height: 1.4;
+}
+
+.poster-title {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 0.98rem;
+    line-height: 1.44;
+    color: #243747;
+    margin-top: 10px;
+    padding-top: 9px;
+    border-top: 1px dashed var(--border-soft);
+}
+
+.poster-title.is-tba {
+    color: var(--muted-color);
+}
+
+.poster-title .math {
+    font-style: normal;
+    white-space: nowrap;
+}
+
+.poster-title .math var {
+    font-style: italic;
+}
+
+.poster-title .math sub,
+.poster-title .math sup {
+    font-size: 0.72em;
+    line-height: 0;
+    font-style: normal;
+}
+
+@media (max-width: 760px) {
+    .posters-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+    .posters-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .poster-card {
+        padding: 10px 12px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .poster-num {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
 }
