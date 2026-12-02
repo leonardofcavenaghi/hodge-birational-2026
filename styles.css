@@ -1752,6 +1752,20 @@ a.cell-link:hover .spk-name {
     font-style: italic;
 }
 
+.poster-title .math var.bar {
+    position: relative;
+    display: inline-block;
+}
+
+.poster-title .math var.bar::before {
+    content: "";
+    position: absolute;
+    left: 0.14em;
+    right: -0.04em;
+    top: 0.34em;
+    border-top: 1px solid currentColor;
+}
+
 .poster-title .math sub,
 .poster-title .math sup {
     font-size: 0.72em;
