@@ -1697,6 +1697,11 @@ td.event-cell a.cell-link:hover .spk-name {
     background: linear-gradient(180deg, rgba(227, 238, 248, 0.32) 0%, var(--surface-subtle) 56px);
 }
 
+.abstract-card.is-seq {
+    border-left-color: #9a7330;
+    background: linear-gradient(180deg, rgba(246, 239, 224, 0.42) 0%, var(--surface-subtle) 56px);
+}
+
 .abstract-card:hover {
     background: #ffffff;
     box-shadow: var(--shadow-sm);
@@ -1735,6 +1740,12 @@ td.event-cell a.cell-link:hover .spk-name {
 .abstract-type.course {
     background-color: var(--course-bg);
     border-color: var(--course-border);
+}
+
+.abstract-type.seq {
+    color: #6e5018;
+    background-color: var(--seq-bg);
+    border-color: var(--seq-border);
 }
 
 .abstract-speaker {
