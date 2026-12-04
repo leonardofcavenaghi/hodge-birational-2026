@@ -1664,9 +1664,120 @@ a.cell-link {
 }
 
 a.cell-link:hover .spk-name {
-    color: #1f5c38;
+    color: var(--secondary-color);
     text-decoration: underline;
     text-underline-offset: 3px;
+}
+
+td.event-cell a.cell-link:hover .spk-name {
+    color: #1f5c38;
+}
+
+/* ==========================================================================
+   Talk & Mini-Course Abstracts
+   ========================================================================== */
+
+.abstracts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.abstract-card {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-soft);
+    border-left: 4px solid var(--primary-color);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    transition: box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.abstract-card.is-course {
+    border-left-color: #2c679c;
+    background: linear-gradient(180deg, rgba(227, 238, 248, 0.32) 0%, var(--surface-subtle) 56px);
+}
+
+.abstract-card:hover {
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+}
+
+.abstract-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 12px;
+    margin-bottom: 8px;
+}
+
+.abstract-slot {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--muted-color);
+    font-variant-numeric: tabular-nums;
+}
+
+.abstract-type {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 2px 9px;
+    border-radius: 999px;
+    color: var(--primary-color);
+    background-color: var(--surface-tint);
+    border: 1px solid var(--border-color);
+}
+
+.abstract-type.course {
+    background-color: var(--course-bg);
+    border-color: var(--course-border);
+}
+
+.abstract-speaker {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 10px;
+}
+
+.abstract-affil {
+    font-size: 0.88rem;
+    color: var(--inst-color);
+}
+
+.abstract-title {
+    font-family: var(--font-serif);
+    font-size: 1.16rem;
+    font-weight: 700;
+    line-height: 1.32;
+    color: var(--primary-color);
+    margin: 8px 0 10px 0;
+}
+
+.abstract-body {
+    font-size: 0.95rem;
+    line-height: 1.66;
+    color: #263847;
+    margin: 0 !important;
+}
+
+.abstract-body .math {
+    font-style: normal;
+    white-space: nowrap;
+}
+
+.abstract-body .math var {
+    font-style: italic;
+}
+
+.abstract-body .math sub,
+.abstract-body .math sup {
+    font-size: 0.72em;
+    line-height: 0;
 }
 
 .posters-grid {
@@ -1785,7 +1896,8 @@ a.cell-link:hover .spk-name {
         gap: 10px;
     }
 
-    .poster-card {
+    .poster-card,
+    .abstract-card {
         padding: 10px 12px;
         break-inside: avoid;
         page-break-inside: avoid;
