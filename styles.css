@@ -1776,6 +1776,10 @@ td.event-cell a.cell-link:hover .spk-name {
     margin: 0 !important;
 }
 
+.abstract-body + .abstract-body {
+    margin-top: 10px !important;
+}
+
 .abstract-body .math {
     font-style: normal;
     white-space: nowrap;

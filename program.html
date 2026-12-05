@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261204b">
+    <link rel="stylesheet" href="styles.css?v=20261205a">
 </head>
 <body>
     <header class="site-header">
@@ -90,7 +90,7 @@
                     <tbody>
                         <tr>
                             <td class="time-col">10:00–10:50</td>
-                            <td class="course-cell"><span class="spk-name">Benjamin Bakker</span><span class="spk-sub">Course I</span></td>
+                            <td class="course-cell"><a class="cell-link" href="#abs-bakker"><span class="spk-name">Benjamin Bakker</span><span class="spk-sub">Course I &middot; Abstract</span></a></td>
                             <td class="course-cell"><a class="cell-link" href="#abs-klingler"><span class="spk-name">Bruno Klingler</span><span class="spk-sub">Course I &middot; Abstract</span></a></td>
                             <td class="course-cell"><a class="cell-link" href="#abs-macri"><span class="spk-name">Emanuele Macrì</span><span class="spk-sub">Course I &middot; Abstract</span></a></td>
                             <td class="seq-cell"><a class="cell-link" href="#abs-meersseman"><span class="spk-name">Laurent Meersseman</span><span class="spk-sub">Title &amp; overview</span></a></td>
@@ -104,7 +104,7 @@
                         </tr>
                         <tr>
                             <td class="time-col">11:10–12:00</td>
-                            <td class="course-cell"><span class="spk-name">Benjamin Bakker</span><span class="spk-sub">Course II</span></td>
+                            <td class="course-cell"><a class="cell-link" href="#abs-bakker"><span class="spk-name">Benjamin Bakker</span><span class="spk-sub">Course II &middot; Abstract</span></a></td>
                             <td class="course-cell"><a class="cell-link" href="#abs-klingler"><span class="spk-name">Bruno Klingler</span><span class="spk-sub">Course II &middot; Abstract</span></a></td>
                             <td class="course-cell"><a class="cell-link" href="#abs-macri"><span class="spk-name">Emanuele Macrì</span><span class="spk-sub">Course II &middot; Abstract</span></a></td>
                             <td class="seq-cell"><a class="cell-link" href="#abs-kslee"><span class="spk-name">Kyoung-Seog Lee</span><span class="spk-sub">Abstract</span></a></td>
@@ -116,7 +116,7 @@
                         <tr>
                             <td class="time-col">14:00–14:50</td>
                             <td><a class="cell-link" href="#abs-guere"><span class="spk-name">Jérémy Guéré</span><span class="spk-sub">Abstract</span></a></td>
-                            <td><span class="spk-name">Andrew Harder</span></td>
+                            <td><a class="cell-link" href="#abs-harder"><span class="spk-name">Andrew Harder</span><span class="spk-sub">Abstract</span></a></td>
                             <td><a class="cell-link" href="#abs-manivel"><span class="spk-name">Laurent Manivel</span><span class="spk-sub">Abstract</span></a></td>
                             <td class="seq-cell"><a class="cell-link" href="#abs-lupercio-1"><span class="spk-name">Ernesto Lupercio</span><span class="spk-sub">Lecture I &middot; Abstract</span></a></td>
                         </tr>
@@ -177,6 +177,20 @@
             <p class="section-intro">Titles and abstracts received so far for Part I (Monday–Thursday, December 7–10). Additional abstracts will be posted as they arrive.</p>
 
             <div class="abstracts-list">
+                <article class="abstract-card is-course" id="abs-bakker">
+                    <div class="abstract-meta">
+                        <span class="abstract-slot">Monday, Dec 7 &middot; 10:00–10:50 &amp; 11:10–12:00</span>
+                        <span class="abstract-type course">Mini-Course (2 Lectures)</span>
+                    </div>
+                    <div class="abstract-speaker">
+                        <span class="poster-author">Benjamin Bakker</span>
+                        <span class="abstract-affil">University of Chicago</span>
+                    </div>
+                    <h4 class="abstract-title">o-minimal GAGA, Hodge theory, and compact moduli of algebraic varieties</h4>
+                    <p class="abstract-body">For any complex algebraic variety <span class="math"><var>X</var></span>, the singular cohomology of <span class="math"><var>X</var></span> is an important topological invariant. This invariant can be enhanced to a Hodge structure, which additionally records the integrals of algebraic differential forms along topological cycles, and therefore also sees the algebraic structure. Hodge structures turn out to be extremely powerful tools in many areas of mathematics, for example in moduli theory: any family of algebraic varieties yields a family (or “variation”) of Hodge structures, which can often be used to build a moduli space of those varieties. The downside is that since Hodge structures are by their very nature highly transcendental, it is more difficult to realize these moduli spaces as algebraic varieties themselves.</p>
+                    <p class="abstract-body">Famously, this story plays out very elegantly for the moduli space <span class="math"><var>A</var><sub><var>g</var></sub></span> of (principally polarized) <span class="math"><var>g</var></span>-dimensional abelian varieties where this perspective gives an exact moduli space, and the work of Baily–Borel provides a beautiful projective compactification of this space which connects the Hodge theory to the classical theory of automorphic forms. I will explain joint work with S. Filipazzi, M. Mauri, and J. Tsimerman which generalizes this picture to any family by constructing Baily–Borel compactifications for arbitrary variations of Hodge structures using o-minimal GAGA, thus settling a question Griffiths first raised in his 1970 ICM address. In the first talk I will describe a general criterion for the semiampleness of line bundles arising from Hodge theory, and in the second talk I will apply this result to the moduli of Calabi–Yau varieties.</p>
+                </article>
+
                 <article class="abstract-card" id="abs-guere">
                     <div class="abstract-meta">
                         <span class="abstract-slot">Monday, Dec 7 &middot; 14:00–14:50</span>
@@ -214,6 +228,20 @@
                     </div>
                     <h4 class="abstract-title">Recent progress on Hodge loci</h4>
                     <p class="abstract-body">Given a smooth projective family over a complex algebraic variety <span class="math"><var>S</var></span>, its Hodge locus is the set of (closed) points of <span class="math"><var>S</var></span> at which exceptional Hodge tensors appear in the cohomology of the corresponding fibres. In the 1990s, Cattani, Deligne and Kaplan proved that this locus is a countable union of closed algebraic subvarieties of <span class="math"><var>S</var></span>, as predicted by the Hodge conjecture. This mini-course will discuss recent advances in our understanding of the geometry of these loci.</p>
+                </article>
+
+                <article class="abstract-card" id="abs-harder">
+                    <div class="abstract-meta">
+                        <span class="abstract-slot">Tuesday, Dec 8 &middot; 14:00–14:50</span>
+                        <span class="abstract-type">Lecture</span>
+                    </div>
+                    <div class="abstract-speaker">
+                        <span class="poster-author">Andrew Harder</span>
+                        <span class="abstract-affil">Lehigh University</span>
+                    </div>
+                    <h4 class="abstract-title">Atoms and semiorthogonal decompositions</h4>
+                    <p class="abstract-body">For a Fano variety, mirror symmetry suggests looking at the singular fibres of its Landau–Ginzburg mirror. I will explain how this leads to the study of quantum atoms, the formal blocks of the generic quantum connection. Their behavior under blow-up gives obstructions to rationality in dimensions three and four, as I will illustrate with examples including joint work with Jiaji Cai and Sukjoo Lee on Fano fourfolds.</p>
+                    <p class="abstract-body">I will conclude with the Artin–Mumford double solid. Using a decomposition theorem for the quantum connections of Severi–Brauer varieties, Sukjoo Lee and I identify the quantum atoms of the blow-up of its ten nodes. One atom is the quantum connection of the Reye congruence Enriques surface, and the other twelve are point atoms. This gives a quantum counterpart to the semiorthogonal decomposition of Hosono and Takagi.</p>
                 </article>
 
                 <article class="abstract-card is-course" id="abs-cavenaghi-1">
