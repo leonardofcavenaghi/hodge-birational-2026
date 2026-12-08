@@ -863,30 +863,25 @@ table.schedule th.col-time {
     width: 116px;
 }
 
+.revalski-days {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+table.schedule.revalski {
+    min-width: 0;
+}
+
 table.schedule.revalski th.col-time,
 table.schedule.revalski td.time-col {
-    width: 138px;
+    width: 116px;
 }
 
 table.schedule.revalski th.col-day {
-    width: calc((100% - 138px) / 2);
-}
-
-.time-line {
-    display: block;
-    line-height: 1.45;
-    font-size: 0.84rem;
-}
-
-.time-day {
-    display: inline-block;
-    width: 2.3em;
-    font-size: 0.72rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-    color: var(--muted-color);
+    width: auto;
     text-align: left;
+    padding-left: 16px;
 }
 
 table.schedule th,
@@ -1244,15 +1239,13 @@ footer.site-footer a:hover {
 
     table.schedule.revalski th.col-time,
     table.schedule.revalski td.time-col {
-        width: 118px;
+        position: static;
+        width: 98px;
+        box-shadow: none;
     }
 
     table.schedule.revalski th.col-day {
-        width: calc((100% - 118px) / 2);
-    }
-
-    .time-line {
-        font-size: 0.76rem;
+        width: auto;
     }
 
     table.schedule td[colspan] {
@@ -1514,6 +1507,10 @@ footer.site-footer a:hover {
         opacity: 1 !important;
     }
 
+    .revalski-days {
+        gap: 12px;
+    }
+
     table.schedule th.col-time,
     td.time-col {
         position: static !important;
@@ -1524,7 +1521,7 @@ footer.site-footer a:hover {
 
     table.schedule.revalski th.col-time,
     table.schedule.revalski td.time-col {
-        width: 112px;
+        width: 86px;
     }
 
     table.schedule th,
